@@ -1,0 +1,237 @@
+{
+  "start": "2026-11-27",
+  "end": "2026-12-03",
+  "items": [
+    {
+      "title": "Runoff biases affect confidence in CMIP6 projections of the Colorado River flow",
+      "author": "You & Delworth",
+      "date": "2026-12-02",
+      "journal": "Communications Earth & Environment",
+      "doi": "10.1038/s43247-026-04181-9",
+      "topics": [
+        "models",
+        "uncertainty"
+      ],
+      "priority": 1,
+      "zh": [
+        "积雪模拟偏差影响科罗拉多河径流预估",
+        "多数 CMIP6 模式模拟的径流峰值较参考资料提前约两个月。交换气候强迫的试验表明，模式对积雪与径流关系的表征差异是未来径流预估分歧的主要来源。",
+        "可按历史融雪期总量、峰值与径流重心时间对模式分组，再交换气候强迫，区分驱动与模型结构的影响。",
+        "研究限于科罗拉多河上游。水年径流量的空间格局难以充分反映季节相位偏差。"
+      ],
+      "en": [
+        "Snow biases and the future of Colorado River flow",
+        "Most CMIP6 models peaked about two months early. Experiments swapping climate forcings attributed much of the spread in projected runoff to differences in how models represent snow and runoff.",
+        "Group models by historical melt-season volume, peak flow and timing, then swap forcings to separate structural and forcing effects.",
+        "The study covers the upper Colorado River basin. Spatial patterns of annual runoff provide limited information on seasonal timing."
+      ]
+    },
+    {
+      "title": "RimNet-SW: A Discrete Operator Learning Framework for Finite-Volume Shallow-Water Modeling Over Complex Topography",
+      "author": "Wu et al.",
+      "date": "2026-11-28",
+      "journal": "Water Resources Research",
+      "doi": "10.1029/2026WR044619",
+      "topics": [
+        "ai",
+        "flood"
+      ],
+      "priority": 1,
+      "zh": [
+        "用神经网络加速浅水模型通量计算",
+        "RimNet-SW 在有限体积模型中学习相邻网格间的通量，保留质量守恒和干湿边界处理。测试中，通量计算成本下降约 71.4%。",
+        "可在城市内涝模拟中只替换计算量大的局部环节，再检验不同地形和降雨事件下的洪峰与到达时间。",
+        "训练数据来自数值求解器，结果受其离散方法限制。通量计算节省的时间只占总耗时的一部分。"
+      ],
+      "en": [
+        "Learning fluxes for faster shallow-water simulations",
+        "RimNet-SW learns fluxes between adjacent cells within a finite-volume solver. It preserves conservation and wetting–drying rules while reducing flux evaluation costs by about 71.4%.",
+        "Test whether replacing a single costly operation in urban flood models preserves peak levels and arrival times across storms and terrain types.",
+        "The network inherits the numerical assumptions of its training solver. The savings apply only to flux evaluation."
+      ]
+    },
+    {
+      "title": "Identifying regional drivers of variability in SWOT-derived water surface elevation accuracy",
+      "author": "Deshpande et al.",
+      "date": "2026-12-01",
+      "journal": "Remote Sensing of Environment",
+      "doi": "10.1016/j.rse.2026.115627",
+      "topics": [
+        "swot",
+        "uncertainty"
+      ],
+      "priority": 1,
+      "zh": [
+        "SWOT 河流水位误差为何因地而异",
+        "印度、美国和澳大利亚的对比显示，地理定位质量下降（标志位 19）是共同的主要误差来源。河段产品在美国和澳大利亚通常较准，印度则以节点产品表现更好。",
+        "可按河宽、岸线形态和站点位置分组，逐步筛除低质量观测，同时报告水位误差与有效样本保留率。",
+        "各地站网密度、高程基准与观测频率不同。部分小时水位经过日平均，限制了向快速风暴增水过程的推广。"
+      ],
+      "en": [
+        "Why SWOT river elevation errors vary by region",
+        "Degraded geolocation quality (Flag 19) was a leading error source in India, the US and Australia. Reach estimates generally outperformed nodes in the US and Australia, with the reverse pattern in India.",
+        "Stratify sites by width, bank geometry and gauge location, then track both error and data retention as filters are applied.",
+        "Gauge density, vertical datums and sampling intervals vary by region. Daily averaging at some sites limits inference about short-lived storm surges."
+      ]
+    },
+    {
+      "title": "Multi-product validation of SWOT water surface elevation in the Pantanal rivers",
+      "author": "Moreno-Oliveira et al.",
+      "date": "2026-12-01",
+      "journal": "Science of Remote Sensing",
+      "doi": "10.1016/j.srs.2026.100524",
+      "topics": [
+        "swot",
+        "flood"
+      ],
+      "priority": 2,
+      "zh": [
+        "四类 SWOT 水位产品在湿地的表现",
+        "巴西潘塔纳尔湿地的评估中，PIXC 水位平均绝对误差为 0.16 米，四类产品中最低。节点与栅格产品在涨水期误差最大，河段产品在低水期表现较差。",
+        "可统一卫星过境与测站配对条件，分别比较涨水、洪峰、退水和低水阶段的产品误差。",
+        "研究区是低坡降内陆湿地。潮汐、海陆交界处的信号干扰及快速增水仍需沿海站点独立检验。"
+      ],
+      "en": [
+        "Comparing four SWOT products in the Pantanal",
+        "PIXC had the lowest mean absolute error at 0.16 m. Node and Raster errors peaked during rising water, while Reach estimates performed poorly at low water.",
+        "Apply identical satellite–gauge matching rules and compare products separately during rising flow, peak, recession and low water.",
+        "The Pantanal is a low-gradient inland wetland. Tides, land–sea contamination and rapid surges require independent coastal validation."
+      ],
+      "resources": [
+        [
+          "数据与脚本",
+          "Data and scripts",
+          "https://github.com/JahdyM/swot-wse-pantanal-rivers"
+        ]
+      ]
+    },
+    {
+      "title": "A raster–vector framework for multi-scale hydrological–hydraulic modeling across large domains",
+      "author": "Berkaoui et al.",
+      "date": "2026-11-30",
+      "journal": "Geoscientific Model Development",
+      "doi": "10.5194/gmd-19-11419-2026",
+      "topics": [
+        "models",
+        "flood"
+      ],
+      "priority": 2,
+      "zh": [
+        "粗网格产流与精细河网如何耦合",
+        "在加龙河流域，研究将栅格产流与矢量河网一维水动力模型耦合。保留网格内部的河道和汇水面积后，模型在 1、5、10 公里网格下无需重新率定即可保持较稳定的洪水时序。",
+        "可将不同分辨率的陆面径流接入同一河网，用 SWOT 水位检验汇流过程对尺度的敏感性。",
+        "仅检验一个流域的一年数据，采用单向耦合与简化河槽几何。跨尺度一致性仍需观测验证。"
+      ],
+      "en": [
+        "Routing coarse-grid runoff through a fine river network",
+        "In the Garonne basin, coupling gridded runoff to a vector-based hydraulic model preserved subgrid drainage areas and channels. Flood timing remained fairly stable at 1, 5 and 10 km without recalibration.",
+        "Route runoff from different land model resolutions through the same network, then use SWOT elevations to test scale sensitivity.",
+        "The test spans one year in one basin and assumes one-way coupling and simplified channels. Consistency across scales still requires observational checks."
+      ],
+      "resources": [
+        [
+          "复现实验",
+          "Replication files",
+          "https://doi.org/10.5281/zenodo.24302357"
+        ],
+        [
+          "模型代码",
+          "Model code",
+          "https://github.com/DassHydro/smash/tree/raster-vector-hh-framework"
+        ]
+      ]
+    },
+    {
+      "title": "Mapping uncertainty in flood impacts: a multi-source assessment and catalogue of simulated, remotely sensed and reported floods in Europe",
+      "author": "Scarpellini et al.",
+      "date": "2026-12-01",
+      "journal": "Natural Hazards and Earth System Sciences",
+      "doi": "10.5194/nhess-26-6257-2026",
+      "topics": [
+        "uncertainty",
+        "flood"
+      ],
+      "priority": 1,
+      "zh": [
+        "防洪标准如何改变欧洲洪灾损失估算",
+        "研究比对模拟、卫星观测与灾情记录。不同防护假设使损失估计相差可达一个数量级，并改变各国的风险排序。约半数模拟事件在其他来源中找不到对应记录。",
+        "多源洪水评估可分别报告各类资料的检出偏差，并检验匹配阈值和防护假设对风险排序的影响。",
+        "卫星资料仅覆盖 2015—2024 年，面积筛选还会遗漏小型洪水。无法匹配的事件可能源于监测或记录缺失。"
+      ],
+      "en": [
+        "How flood protection assumptions alter loss estimates",
+        "Comparing simulations, satellite observations and reports across Europe showed that protection assumptions could change estimated losses by an order of magnitude and reorder national risk rankings. Roughly half of simulated events had no counterpart in the other sources.",
+        "Report detection bias by source and test how event matching thresholds and protection assumptions affect risk rankings.",
+        "Satellite observations cover 2015–2024. Area thresholds exclude small events, and unmatched events can reflect gaps in monitoring or reporting."
+      ],
+      "resources": [
+        [
+          "代码与数据",
+          "Code and data",
+          "https://doi.org/10.5281/zenodo.19666073"
+        ]
+      ]
+    },
+    {
+      "title": "European runoff drought event types: from historical classification to projected future changes",
+      "author": "Nasreen et al.",
+      "date": "2026-12-03",
+      "journal": "Hydrology and Earth System Sciences",
+      "doi": "10.5194/hess-30-7521-2026",
+      "topics": [
+        "models"
+      ],
+      "priority": 2,
+      "zh": [
+        "欧洲径流干旱的成因正在发生变化",
+        "研究按形成机制划分七类径流干旱。在 RCP4.5 情景下，五个气候模式预估的降雨亏缺型干旱频率增加 13%–116%，冷雪季型干旱频率下降 28%–84%。",
+        "可按少雪、提前融雪、降水相态转换和复合暖干事件分类，分别检验融雪期径流总量、峰值与时间异常。",
+        "预估依赖单一水文模型和分类阈值，未考虑水库调度、取水或灌溉。"
+      ],
+      "en": [
+        "Shifting causes of European runoff drought",
+        "The study identified seven drought types. Under RCP4.5, five climate models projected a 13–116% increase in rainfall-deficit drought frequency and a 28–84% decline in cold snow season droughts.",
+        "Separate low snowfall, early melt, precipitation phase shifts and compound warm–dry events when diagnosing melt-season volume, peak and timing anomalies.",
+        "Projections depend on one hydrological model and the classification thresholds. Reservoir operations, withdrawals and irrigation were excluded."
+      ],
+      "resources": [
+        [
+          "分类代码",
+          "Classification code",
+          "https://doi.org/10.5281/zenodo.18479544"
+        ]
+      ]
+    },
+    {
+      "title": "SPatial Efficiency And Kmoments (SPEAK): evaluating spatial consistency in (semi)distributed rainfall–runoff models",
+      "author": "Moreno et al.",
+      "date": "2026-12-01",
+      "journal": "Hydrology and Earth System Sciences",
+      "doi": "10.5194/hess-30-7433-2026",
+      "topics": [
+        "models",
+        "uncertainty"
+      ],
+      "priority": 2,
+      "zh": [
+        "如何检验流域内部蒸散发的空间格局",
+        "智利 43 个流域的试验中，只用流量率定的模型即使达到 0.88 的 KGE 中位数，仍可能误判蒸散发的时空变化。半分布式试验中，SPEAK 在 28 个流域的归一化均方根误差低于 SPAEF。",
+        "可在出口流量指标之外加入蒸散发、雪水当量或土壤湿度的空间约束，识别不同过程间的误差补偿。",
+        "研究仅采用一个模型，参考蒸散发产品也存在误差。SPEAK 与 WSPAEF 的整体表现接近。"
+      ],
+      "en": [
+        "Testing spatial patterns of evapotranspiration",
+        "Across 43 Chilean basins, discharge-only calibration achieved a median KGE of 0.88 yet could miss spatial and seasonal evapotranspiration patterns. In the semi-distributed setup, SPEAK reduced normalized RMSE relative to SPAEF in 28 basins.",
+        "Add spatial constraints on evapotranspiration, snow water equivalent or soil moisture to outlet flow metrics to identify compensating process errors.",
+        "The study uses one model and an uncertain evapotranspiration reference. SPEAK and WSPAEF performed similarly overall."
+      ],
+      "resources": [
+        [
+          "代码与数据",
+          "Code and data",
+          "https://doi.org/10.17605/OSF.IO/86VQ3"
+        ]
+      ]
+    }
+  ]
+}

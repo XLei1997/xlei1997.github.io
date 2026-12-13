@@ -1,0 +1,295 @@
+{
+  "start": "2026-12-04",
+  "end": "2026-12-10",
+  "items": [
+    {
+      "title": "Strong yet hidden changes in riverine floods across the globe",
+      "author": "Shen et al.",
+      "date": "2026-12-07",
+      "journal": "PNAS",
+      "doi": "10.1073/pnas.2627100123",
+      "topics": [
+        "models",
+        "flood",
+        "ai",
+        "uncertainty"
+      ],
+      "priority": 1,
+      "zh": [
+        "单站观测遗漏了多少洪水变化？",
+        "四组全球水文模拟覆盖 41,683 个流域。单站检出流域洪水密度上升趋势的概率中位数为 48%，当阈值提高至第 99.97 百分位时降至 21%。",
+        "将单站流量趋势与全河网年均超阈天数对照，检验站点分布对洪水变化判断的影响。",
+        "流域趋势依赖模型重建。检出概率衡量单站的代表性，不能解释为洪水预报的命中率。"
+      ],
+      "en": [
+        "How much flood change can one gauge miss?",
+        "Across 41,683 basins, a four-member model ensemble put the median probability of detecting rising basin flood density with one gauge at 48%. It fell to 21% at the 99.97th percentile threshold.",
+        "Compare single-gauge trends with mean annual exceedance days across river reaches to assess the effect of gauge coverage.",
+        "Basin trends rely on model reconstructions. Detection probability measures gauge representativeness, distinct from forecast skill."
+      ],
+      "resources": [
+        [
+          "作者配图解读",
+          "Maps and commentary",
+          "https://phys.org/news/2026-12-patterns-gauges.html"
+        ],
+        [
+          "代码与数据",
+          "Code and data",
+          "https://doi.org/10.5281/zenodo.23793325"
+        ]
+      ]
+    },
+    {
+      "title": "Limits of the Nash-Sutcliffe and Kling-Gupta efficiencies in constraining hydrologic model simulations",
+      "author": "Knoben et al.",
+      "date": "2026-12-10",
+      "journal": "EGUsphere",
+      "doi": "10.5194/egusphere-2026-7308",
+      "topics": [
+        "models",
+        "uncertainty"
+      ],
+      "priority": 1,
+      "preprint": true,
+      "zh": [
+        "高 NSE 和 KGE 能说明什么？",
+        "合成试验和实际模拟表明，即使流量均值与标准差都正确，模拟流量分布仍可能明显失真。高相关也可能掩盖单个时刻的较大误差。",
+        "评估融雪径流时，可分别检验总量、洪峰大小与时间，并依据研究用途设定误差容限。",
+        "研究揭示了综合指标可能遗漏的误差，具体容限仍需结合流域与任务确定。"
+      ],
+      "en": [
+        "What can high NSE and KGE scores tell us?",
+        "In synthetic and real cases, matching the mean and standard deviation still allowed large errors in the flow distribution. High correlations could also mask errors at individual time steps.",
+        "Test snowmelt runoff volume, peak magnitude and timing separately with tolerances that reflect the intended use.",
+        "The analysis identifies possible blind spots. Acceptable errors still depend on the basin and application."
+      ],
+      "resources": [
+        [
+          "补充材料",
+          "Supplement",
+          "https://doi.org/10.5194/egusphere-2026-7308-supplement"
+        ]
+      ]
+    },
+    {
+      "title": "National-scale autocalibration of a physically-based hydrological model and evaluation of discharge and groundwater across 698 UK catchments",
+      "author": "McGrady et al.",
+      "date": "2026-12-08",
+      "journal": "Hydrology and Earth System Sciences",
+      "doi": "10.5194/hess-30-7651-2026",
+      "topics": [
+        "models",
+        "uncertainty"
+      ],
+      "priority": 1,
+      "zh": [
+        "径流率定改善了地下水模拟吗？",
+        "英国 698 个流域仅用流量率定后，验证期流量 NSE 中位数由 0.69 升至 0.82。55 口井的地下水位 RMSE 中位数却由 12.03 m 升至 13.71 m。",
+        "可在不同产流方案之间保留独立的地下水位、土壤水分或雪水当量观测，检验内部过程是否同步改善。",
+        "地下水验证仅覆盖有监测井的部分流域，误差随含水层类型而异。"
+      ],
+      "en": [
+        "Does fitting discharge improve groundwater estimates?",
+        "Across 698 UK catchments, calibrating to discharge alone raised median validation NSE from 0.69 to 0.82. Median groundwater level RMSE rose from 12.03 to 13.71 m across 55 boreholes.",
+        "Reserve groundwater levels, soil moisture or snow water equivalent as independent checks on runoff generation schemes.",
+        "Only a subset of catchments had borehole observations. Errors varied with aquifer type."
+      ],
+      "resources": [
+        [
+          "率定代码",
+          "Calibration code",
+          "https://github.com/nclwater/Shetran-automatic-calibration"
+        ],
+        [
+          "模拟流量",
+          "Simulated discharge",
+          "https://catalogue.ceda.ac.uk/uuid/a2e1601a29004c13849be5e84594f37a/"
+        ]
+      ],
+      "figure": {
+        "url": "https://hess.copernicus.org/articles/30/7651/2026/hess-30-7651-2026-f11.png",
+        "source": "https://hess.copernicus.org/articles/30/7651/2026/#:~:text=Comparison%20of%20groundwater%20validation%20metrics",
+        "caption": [
+          "图 11　按含水层类型对比率定前后的地下水位误差和相关系数。",
+          "Fig. 11. Groundwater errors and correlations before and after calibration, grouped by aquifer type."
+        ],
+        "license": "CC BY 4.0"
+      }
+    },
+    {
+      "title": "Interferometric synthetic aperture radar (InSAR) phase data assimilation for Bayesian snow water equivalent estimation",
+      "author": "Margulis et al.",
+      "date": "2026-12-08",
+      "journal": "The Cryosphere",
+      "doi": "10.5194/tc-20-7315-2026",
+      "topics": [
+        "models",
+        "uncertainty"
+      ],
+      "priority": 2,
+      "zh": [
+        "用雷达相位约束雪水当量",
+        "在 6 天重访、相位完全解缠的模拟试验中，贝叶斯同化后雪水当量的均方根误差为确定性反演的 5%–34%。相位缠绕时，同化也能减轻部分反演偏差。",
+        "将雪水当量的后验分布传递到径流模拟中，检验观测约束对融雪总量、洪峰和时间的影响。",
+        "试验采用合成观测。湿雪造成的长时间观测缺口会削弱同化效果。"
+      ],
+      "en": [
+        "Constraining snow water equivalent with radar phase",
+        "In simulations with six-day revisits and perfectly unwrapped phase, Bayesian assimilation reduced snow water equivalent RMSE to 5–34% of the deterministic retrieval error. It also mitigated bias from phase wrapping.",
+        "Propagate posterior snow water equivalent estimates into runoff simulations to test effects on volume, peak flow and timing.",
+        "The experiments used synthetic observations. Long gaps during wet snow conditions weakened performance."
+      ],
+      "resources": [
+        [
+          "雪模型",
+          "Snow model",
+          "https://doi.org/10.5281/zenodo.7986759"
+        ],
+        [
+          "补充材料",
+          "Supplement",
+          "https://doi.org/10.5194/tc-20-7315-2026-supplement"
+        ]
+      ],
+      "figure": {
+        "url": "https://tc.copernicus.org/articles/20/7315/2026/tc-20-7315-2026-f13.png",
+        "source": "https://tc.copernicus.org/articles/20/7315/2026/#:~:text=The%20black%20horizontal%20lines%20for%20each%20bar",
+        "caption": [
+          "图 13　比较相位缠绕时各波段的估计误差。黑色横线标记完全解缠时的误差。",
+          "Fig. 13. Estimation errors by radar band under phase wrapping. Black lines show the unwrapped reference."
+        ],
+        "license": "CC BY 4.0"
+      }
+    },
+    {
+      "title": "Extracting interpretable representation of catchment hydrological processes with deep learning",
+      "author": "Liu et al.",
+      "date": "2026-12-08",
+      "journal": "Hydrology and Earth System Sciences",
+      "doi": "10.5194/hess-30-7691-2026",
+      "topics": [
+        "ai",
+        "models"
+      ],
+      "priority": 2,
+      "zh": [
+        "从径流观测提取可检验的过程关系",
+        "研究将时间差分损失正则化引入满足质量守恒的水箱模型。在三个山区流域，LSTM 多次训练得到的产流、蓄水和汇流响应关系较为稳定。",
+        "比较不同过程方案下的响应曲线，再用独立的土壤水分或蒸散观测检验这些关系。",
+        "多次训练结果相近仍无法证明过程解释唯一，跨流域适用性也有待检验。"
+      ],
+      "en": [
+        "Learning testable process relationships from streamflow",
+        "With temporal-difference loss regularization in a mass-conserving bucket model, an LSTM recovered consistent runoff, storage and routing relationships across repeated fits in three mountain catchments.",
+        "Compare response curves across process formulations and test them against independent soil moisture or evapotranspiration measurements.",
+        "Repeated fits can converge on similar curves even when other explanations remain possible. Transfer to other basins remains open."
+      ],
+      "resources": [
+        [
+          "代码与数据",
+          "Code and data",
+          "https://doi.org/10.5281/zenodo.24193305"
+        ]
+      ],
+      "figure": {
+        "url": "https://hess.copernicus.org/articles/30/7691/2026/hess-30-7691-2026-f09-high-res.png",
+        "source": "https://hess.copernicus.org/articles/30/7691/2026/#:~:text=Runoff%20generation%20and%20the%20dynamics%20of%20integrated%20subsurface%20bucket",
+        "caption": [
+          "图 9　比较两种方法得到的产流与地下蓄水响应。实线为 TDLR，散点为 dPL-HBV。",
+          "Fig. 9. Runoff and subsurface storage responses from TDLR (lines) and dPL-HBV (points)."
+        ],
+        "license": "CC BY 4.0"
+      }
+    },
+    {
+      "title": "Estimation of daily snow density over the Northern Hemisphere using a spatiotemporal ConvLSTM model",
+      "author": "Hu et al.",
+      "date": "2026-12-09",
+      "journal": "EGUsphere",
+      "doi": "10.5194/egusphere-2026-7448",
+      "topics": [
+        "ai",
+        "models",
+        "uncertainty"
+      ],
+      "priority": 2,
+      "preprint": true,
+      "zh": [
+        "北半球逐日雪密度重建",
+        "ConvLSTM 重建了 1982–2026 年北半球 0.1° 逐日雪密度。在 10 个独立站点的 1,859 个样本中，模型与 ERA5-Land 的 R² 分别为 0.690 和 0.354。",
+        "比较固定与动态雪密度对雪深换算雪水当量的影响，追踪由此引起的融雪径流偏差。",
+        "资料覆盖 1982 年 9 月至 2026 年 6 月。2021 年起的结果为缺少观测约束的时间外推。"
+      ],
+      "en": [
+        "Daily snow density across the Northern Hemisphere",
+        "A ConvLSTM reconstructed daily snow density on a 0.1° grid for 1982–2026. Across 1,859 independent samples from 10 sites, R² was 0.690 for the model and 0.354 for ERA5-Land.",
+        "Compare fixed and dynamic density assumptions when converting snow depth to snow water equivalent, then trace their effects on melt runoff.",
+        "The record spans September 1982 to June 2026. Estimates from 2021 onward are extrapolations without observational constraints."
+      ]
+    },
+    {
+      "title": "Flood nowcasting based on deep learning and radar rainfall estimates: A reliable and efficient framework for diverse flood regimes",
+      "author": "Hou et al.",
+      "date": "2026-12-09",
+      "journal": "Natural Hazards and Earth System Sciences",
+      "doi": "10.5194/nhess-26-6393-2026",
+      "topics": [
+        "flood",
+        "ai",
+        "uncertainty"
+      ],
+      "priority": 2,
+      "zh": [
+        "预见期延长如何影响洪水预报？",
+        "在澳大利亚亨特谷三个站点，研究用雷达降雨和水位驱动 LSTM。回报 2021 年 3 月洪水时，平均水位 RMSE 从预见期 90 分钟的 0.09 m 升至 12 小时的 0.45 m。",
+        "按洪水形成机制和预见期分组，追踪水位误差对预警阈值判断与淹没范围估计的影响。",
+        "验证集中在三个站点，实时预报重点展示了 2025 年的一场洪水，跨事件可靠性仍需检验。"
+      ],
+      "en": [
+        "How does flood forecast error grow with lead time?",
+        "An LSTM used radar rainfall and river levels at three sites in Australia’s Hunter Valley. In a March 2021 flood hindcast, mean water level RMSE rose from 0.09 m at 90 minutes to 0.45 m at 12 hours.",
+        "Stratify errors by flood mechanism and lead time, then trace their effects on warning thresholds and mapped inundation.",
+        "Evaluation covered three locations. The operational demonstration focused on one flood in 2025, leaving reliability across events uncertain."
+      ],
+      "resources": [
+        [
+          "补充材料",
+          "Supplement",
+          "https://doi.org/10.5194/nhess-26-6393-2026-supplement"
+        ]
+      ]
+    },
+    {
+      "title": "Attribution of changes in small and large floods across Brazil",
+      "author": "Anzolin et al.",
+      "date": "2026-12-07",
+      "journal": "Hydrology and Earth System Sciences",
+      "doi": "10.5194/hess-30-7587-2026",
+      "topics": [
+        "flood",
+        "models"
+      ],
+      "priority": 3,
+      "zh": [
+        "洪水量级改变了主导因素吗？",
+        "巴西 765 个流域的分析显示，小洪水变化多与前期湿润度相关，大洪水变化通常与降雨峰值有关。在蓄水能力强的流域，两类洪水都受前期湿润度影响。",
+        "按洪峰量级和流域蓄水能力分层，检验前期储水与事件降水的相对贡献是否发生变化。",
+        "研究基于巴西流域的统计归因。向融雪主导区迁移时，还要考虑积雪储水与融化过程。"
+      ],
+      "en": [
+        "Do flood drivers change with event magnitude?",
+        "Across 765 Brazilian catchments, small flood changes generally tracked antecedent wetness and large flood changes tracked peak rainfall. In catchments with high storage capacity, wetness mattered for both.",
+        "Stratify events by peak flow and basin storage capacity to compare the roles of prior storage and event rainfall.",
+        "This statistical attribution covers Brazil. Applications to snow-dominated basins would need explicit treatment of snow storage and melt."
+      ],
+      "resources": [
+        [
+          "降雨与流量数据",
+          "Rainfall and streamflow",
+          "https://doi.org/10.5281/zenodo.15025488"
+        ]
+      ]
+    }
+  ]
+}
