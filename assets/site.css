@@ -51,9 +51,10 @@ h1 span{font:400 clamp(2rem,3.15vw,2.85rem)/1.12 var(--serif);letter-spacing:-.0
 .primary:hover{background:#0b4363}
 .secondary:hover,.secondary[aria-pressed=true]{background:#e4f2f8;border-color:#739aaf}
 .orcid{font:700 .8125rem/19px Arial;border-radius:50%;height:19px;width:19px;color:white;background:#699423;text-align:center;letter-spacing:-.06em}
-.profile-links{flex-basis:100%;display:flex;align-items:center;flex-wrap:wrap;gap:0 24px}
-.profile-links a{display:inline-flex;align-items:center;gap:7px;font-size:.93rem;font-weight:550;color:#10537b;min-height:38px}
-.profile-links a:hover{color:var(--teal);text-decoration:underline;text-underline-offset:4px}
+.contacts{gap:10px}
+.contacts a{padding-inline:13px;white-space:nowrap}
+.pub-heading{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px}
+.pub-heading p{color:var(--muted);font-size:.94rem;font-variant-numeric:tabular-nums}
 .rg-mark{display:inline-block;line-height:1;font:700 1.1rem/1 Georgia,serif;color:#00776f}
 .rg-mark sup{font-size:.66em}
 .portrait{width:min(26vw,342px);aspect-ratio:1;position:relative;justify-self:center;border-radius:50%;background:white;border:7px solid #ffffffea;box-shadow:0 12px 42px #304d6229}
@@ -277,9 +278,31 @@ footer a:hover,footer button:hover,.import:hover{text-decoration:underline;text-
   .reader{padding:18px}.contents{max-height:220px}
   .footline>div{gap:16px;flex-wrap:wrap}.link{font-size:.875rem}
 }
-@media(max-width:900px){
-  .contacts .profile-links a{padding:0;gap:6px;min-height:40px;font-size:.875rem}
-  .profile-links{gap:0 16px}
+@media(max-width:1260px){
+  .contacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:387px}
+}
+@media(max-width:780px){
+  .contacts{width:100%;max-width:none;grid-template-columns:repeat(4,auto)}
+  .contacts a{padding-inline:6px}
+  .pub-heading{display:contents}
+  .pub-heading p{order:3;width:100%;font-size:.875rem}
+  .en .pub-heading h2{font-size:1.7rem}
+  .tabs button{min-height:42px}
+  .select{min-width:0}
+  .stat{min-width:0}
+}
+@media(max-width:630px){
+  .contacts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .contacts a{min-height:44px}
+  .en nav a{line-height:1.12;white-space:normal;text-align:center}
+  .figure-tabs{gap:12px}
+}
+@media(max-width:370px){
+  .contacts a{font-size:.8rem}
+  .figure-tabs{gap:8px}
+  .figure-tabs button{font-size:.8rem}
+  .source-note a{font-size:.9rem}
+  .source-note small{font-size:.75rem}
 }
 @media(max-width:385px){
   .en nav a{font-size:.75rem;white-space:normal;line-height:1.1;text-align:center}
