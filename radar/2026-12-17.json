@@ -1,0 +1,336 @@
+{
+  "start": "2026-12-11",
+  "end": "2026-12-17",
+  "items": [
+    {
+      "title": "Assessing spatially distributed snow simulations with MEB-Crocus in subalpine forests through modelling experiments",
+      "author": "Mazzotti et al.",
+      "date": "2026-12-16",
+      "journal": "Hydrology and Earth System Sciences",
+      "doi": "10.5194/hess-30-7895-2026",
+      "topics": [
+        "models",
+        "uncertainty"
+      ],
+      "priority": 1,
+      "zh": [
+        "森林积雪差异有多少来自植被输入？",
+        "瑞士阿尔卑斯山区 7 年、250 米模拟中，单换植被资料和单换过程参数化造成的峰值雪水当量平均绝对差分别为 21 和 26 毫米。改进冠层截留与卸雪后，过程方案间的差缩至 14.5 毫米。",
+        "先统一森林结构，再按海拔和林冠密度检验雪过程复杂度能否改善融雪径流总量、峰值及累计过半日期。",
+        "参照是 FSM2oshd 模型，并非分布式观测。这些差值不能直接相加，也不是径流误差。"
+      ],
+      "en": [
+        "Vegetation inputs or snow physics?",
+        "In seven years of 250 m Swiss Alpine simulations, swapping vegetation data or process schemes produced mean absolute differences of 21 and 26 mm in peak SWE. Revised interception and unloading reduced the latter to 14.5 mm.",
+        "Hold forest structure constant and stratify by elevation and canopy density before testing effects on melt-season volume, peak discharge and half-volume date.",
+        "FSM2oshd is a model benchmark. These absolute differences are neither additive nor observed errors in discharge."
+      ],
+      "resources": [
+        [
+          "MEB-Crocus 代码与输入",
+          "MEB-Crocus code and inputs",
+          "https://doi.org/10.5281/zenodo.18888458"
+        ],
+        [
+          "FSM2oshd 代码",
+          "FSM2oshd code",
+          "https://doi.org/10.5281/zenodo.14290599"
+        ],
+        [
+          "前版",
+          "Preprint",
+          "https://doi.org/10.5194/egusphere-2026-1464"
+        ]
+      ],
+      "figure": {
+        "url": "https://hess.copernicus.org/articles/30/7895/2026/hess-30-7895-2026-f12.png",
+        "source": "https://hess.copernicus.org/articles/30/7895/2026/",
+        "caption": [
+          "图 12｜比较 a、b、e 的海拔与坡向分布：冠层方案改进后，模型间差异小于植被输入差异。Mazzotti 等，2026。",
+          "Fig. 12 | Panels a, b and e separate vegetation and process contrasts by elevation and aspect. Mazzotti et al., 2026."
+        ],
+        "license": "CC BY 4.0"
+      }
+    },
+    {
+      "title": "Right for the wrong reasons: data driven and physics based rainfall forecasts match two Luxembourg floods only when soil infiltration is omitted",
+      "author": "Rehman, Teferle & Schumann",
+      "date": "2026-12-11",
+      "journal": "EGUsphere",
+      "doi": "10.5194/egusphere-2026-6634",
+      "topics": [
+        "uncertainty",
+        "flood",
+        "ai"
+      ],
+      "priority": 1,
+      "zh": [
+        "降雨偏少为何反而算准了洪峰？",
+        "卢森堡 Alzette 洪水中，预报降雨比雷达少 22%–24%。不计入渗时，预报驱动的平均洪峰比为 0.73–0.91，优于雷达。加入 Green–Ampt 入渗后，预报降至 0.30–0.44，雷达为 0.81–0.82。两套水动力模型均出现反转。",
+        "把降水驱动和入渗方案交叉，联合检查雨量、径流总量和洪峰，识别误差抵消。",
+        "只分析两场洪水；上述数字对应 2021 年事件。断面流量提取与土壤导水率都会影响判断。"
+      ],
+      "en": [
+        "When too little rain improves peak flow",
+        "In the Alzette flood, forecasts supplied 22–24% less rain than radar. Without infiltration their mean peak ratios of 0.73–0.91 beat radar. With Green–Ampt infiltration, forecasts fell to 0.30–0.44 versus 0.81–0.82 for radar in two solvers.",
+        "Cross precipitation sources with infiltration schemes and check rainfall, volume and peak together for compensation.",
+        "Only two events were studied. These numbers refer to 2021; cross-section discharge extraction and conductivity matter."
+      ],
+      "resources": [
+        [
+          "图 5 · 第 16 页",
+          "Fig. 5 · p. 16",
+          "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-6634/egusphere-2026-6634.pdf#page=16"
+        ],
+        [
+          "运行文件、脚本与结果",
+          "Runs, scripts and scores",
+          "https://doi.org/10.5281/zenodo.23691438"
+        ],
+        [
+          "LISFLOOD-FP 8.3",
+          "LISFLOOD-FP 8.3",
+          "https://doi.org/10.5281/zenodo.13121119"
+        ],
+        [
+          "CAMELS-LUX",
+          "CAMELS-LUX",
+          "https://doi.org/10.5281/zenodo.18776538"
+        ]
+      ],
+      "preprint": true
+    },
+    {
+      "title": "Landscape controls on streamflow response show pronounced spatial variation across Europe",
+      "author": "Rudlang et al.",
+      "date": "2026-12-16",
+      "journal": "EGUsphere",
+      "doi": "10.5194/egusphere-2026-7390",
+      "topics": [
+        "models",
+        "uncertainty",
+        "ai"
+      ],
+      "priority": 1,
+      "zh": [
+        "先按气候分组，再看流域异质性",
+        "作者将欧洲 6,952 个流域分入 8 个气候区，再用 40 项流量特征区分区内水文类型。区际差异主要体现在高流量出现时间，区内则更多体现为蓄水及响应动力学。",
+        "在气候区内比较复杂度效应，再留出整区检验迁移。可将高流量时序与蓄水响应分别建模。",
+        "阿尔卑斯山区海拔、植被与雪盖仍共变。随机森林的 SHAP 排名不是机制归因。"
+      ],
+      "en": [
+        "Separate climate from landscape heterogeneity",
+        "Across 6,952 European basins in eight climate regions, 40 streamflow signatures distinguished regimes. High-flow timing separated regions; storage and response dynamics better distinguished regimes within regions.",
+        "Estimate complexity effects within regions, then withhold entire regions for transfer tests. Analyse timing separately from storage response.",
+        "Elevation, vegetation and snow still covary in the Alps. Random forest SHAP rankings do not identify causal mechanisms."
+      ],
+      "resources": [
+        [
+          "图 6 · 第 21 页",
+          "Fig. 6 · p. 21",
+          "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7390/egusphere-2026-7390.pdf#page=21"
+        ],
+        [
+          "分析代码与分区",
+          "Analysis and classifications",
+          "https://doi.org/10.5281/zenodo.25231684"
+        ],
+        [
+          "EStreams",
+          "EStreams",
+          "https://doi.org/10.5281/zenodo.14778580"
+        ]
+      ],
+      "preprint": true
+    },
+    {
+      "title": "Assimilating Terrestrial Water Storage Anomalies from Future Satellite Gravity Missions: Impacts on Water, Energy and Carbon Cycle Estimates in a Land Surface Model",
+      "author": "Nitschke et al.",
+      "date": "2026-12-14",
+      "journal": "EGUsphere",
+      "doi": "10.5194/egusphere-2026-7421",
+      "topics": [
+        "uncertainty",
+        "models"
+      ],
+      "priority": 2,
+      "zh": [
+        "同化收益随评价尺度而变",
+        "在合成卫星重力观测实验中，与 GRACE-C 同化相比，MAGIC 同化使伊比利亚半岛陆地储水趋势的均方根误差在 3 公里尺度降低 4.1%，按 196 公里聚合后降低 29.3%。东欧对应值为 3.0% 和 6.3%。",
+        "分别在观测支持尺度、模式网格和流域出口验证，判断储水改进能否传递到融雪径流。",
+        "这是由模式提供真值的合成实验。不能据此断言未来卫星实测或细网格流量会获同等改善。"
+      ],
+      "en": [
+        "Assimilation gains depend on evaluation scale",
+        "Relative to GRACE-C assimilation, synthetic MAGIC assimilation reduced Iberian terrestrial water storage trend RMSE by 4.1% at 3 km and 29.3% at 196 km. Eastern European reductions were 3.0% and 6.3%.",
+        "Evaluate at observation support, model grid and basin outlet separately to test whether storage gains propagate to melt runoff.",
+        "A model supplies the synthetic truth. Real satellite performance and streamflow gains remain untested."
+      ],
+      "resources": [
+        [
+          "图 3 · 第 13 页",
+          "Fig. 3 · p. 13",
+          "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7421/egusphere-2026-7421.pdf#page=13"
+        ],
+        [
+          "模拟输出",
+          "Simulations",
+          "https://doi.org/10.5281/zenodo.24526201"
+        ],
+        [
+          "模型代码入口",
+          "Model software",
+          "https://github.com/HPSCTerrSys/"
+        ],
+        [
+          "任务误差协方差",
+          "Mission error covariances",
+          "https://isdc-data.gfz.de/future_missions/"
+        ]
+      ],
+      "preprint": true
+    },
+    {
+      "title": "INFLOW-AI v2.1: a machine learning framework for predicting out-of-sample extreme seasonal flood extents",
+      "author": "Rapson et al.",
+      "date": "2026-12-16",
+      "journal": "Geoscientific Model Development",
+      "doi": "10.5194/gmd-19-11931-2026",
+      "topics": [
+        "ai",
+        "flood",
+        "uncertainty"
+      ],
+      "priority": 2,
+      "zh": [
+        "极端淹没预报：先改预测目标，再看模型",
+        "南苏丹苏德湿地试验用 Transformer 预测逐旬淹没面积距平的差分，再约束 ConvLSTM 的空间分布。提前六旬时，极端样本的面积 MAE 比原值持续性基线低 45.3%，比同变换持续性基线低 33.6%。",
+        "在相同时间留出下，分开检验目标变换与网络结构的贡献，同时保留原量纲极端误差。",
+        "原尺度超过训练均值五个标准差的样本，变换后未必仍在分布外；面积结果不能直接外推为洪峰技巧。"
+      ],
+      "en": [
+        "Transforming the target for extreme inundation",
+        "In the Sudd, a Transformer predicts changes in seasonal inundation anomalies to constrain a ConvLSTM map. Six dekads ahead, extreme-case area MAE fell 45.3% against raw persistence and 33.6% against persistence on the same transformed target.",
+        "With a fixed temporal holdout, separate target transformation from architecture and report extreme errors in original units.",
+        "Five-standard-deviation extremes need not remain out of distribution after transformation. Area skill is not peak-flow skill."
+      ],
+      "resources": [
+        [
+          "代码",
+          "Code",
+          "https://doi.org/10.5281/zenodo.18258570"
+        ],
+        [
+          "数据与复图",
+          "Data and notebooks",
+          "https://doi.org/10.5281/zenodo.18261701"
+        ],
+        [
+          "GitHub",
+          "GitHub",
+          "https://github.com/algorithmicgovernance/INFLOW-AI"
+        ],
+        [
+          "前版",
+          "Preprint",
+          "https://doi.org/10.5194/egusphere-2026-66"
+        ]
+      ],
+      "figure": {
+        "url": "https://gmd.copernicus.org/articles/19/11931/2026/gmd-19-11931-2026-f10.png",
+        "source": "https://gmd.copernicus.org/articles/19/11931/2026/",
+        "caption": [
+          "图 10｜虚线右侧是测试期；同一变换下，持续性模型（a）的尖峰比 Transformer（b）更明显。Rapson 等，2026。",
+          "Fig. 10 | Right of the split, persistence (a) produces larger spikes than the Transformer (b) for the same target. Rapson et al., 2026."
+        ],
+        "license": "CC BY 4.0"
+      }
+    },
+    {
+      "title": "Rating surfaces for quantifying compound flooding at points of interest",
+      "author": "Wang et al.",
+      "date": "2026-12-17",
+      "journal": "Hydrology and Earth System Sciences",
+      "doi": "10.5194/hess-30-7921-2026",
+      "topics": [
+        "flood",
+        "uncertainty"
+      ],
+      "priority": 2,
+      "zh": [
+        "同一组洪痕能否区分复合洪水模型？",
+        "得州东南部研究用二维响应面描述海岸水位、河流流量和降雨两两组合下的最大水深。999 种组合中，Silsbee 第 2 个关注点在两类含河流驱动的情景下，简化模型减 SFINCS 的水深差中位数均超过 4 米。",
+        "用响应面识别高分歧位置，在这些位置增加潮位、洪痕和积水观测，比只比较区域均值更能区分模型。",
+        "这是局部模型差值，不是实测误差。仅用 6 处 Harvey 洪痕验证，固定海岸水位不能解析洪潮错峰。"
+      ],
+      "en": [
+        "Can high-water marks discriminate flood models?",
+        "Rating surfaces represent peak depth for pairs of coastal level, discharge and rainfall drivers in southeast Texas. Across 999 combinations, median simplified-model minus SFINCS depth exceeded 4 m at Silsbee POI 2 for both pairings involving discharge.",
+        "Target high-disagreement sites with stage and depth observations rather than comparing regional means alone.",
+        "This is a local model contrast, not observed error. Six Harvey marks and static coastal levels cannot test flood–tide phasing."
+      ],
+      "resources": [
+        [
+          "pyGeoFlood",
+          "pyGeoFlood",
+          "https://doi.org/10.5281/zenodo.25106423"
+        ],
+        [
+          "SFINCS 文档",
+          "SFINCS docs",
+          "https://sfincs.readthedocs.io/en/latest/"
+        ],
+        [
+          "前版",
+          "Preprint",
+          "https://doi.org/10.5194/egusphere-2026-577"
+        ]
+      ],
+      "figure": {
+        "url": "https://hess.copernicus.org/articles/30/7921/2026/hess-30-7921-2026-f07-high-res.png",
+        "source": "https://hess.copernicus.org/articles/30/7921/2026/",
+        "caption": [
+          "图 7｜Silsbee 关注点 2 的灰色箱体明显右移，说明两模型即使在洪痕点接近，也可能在别处相差很大。Wang 等，2026。",
+          "Fig. 7 | The grey boxes at Silsbee POI 2 show substantial local differences despite closer agreement at high-water marks. Wang et al., 2026."
+        ],
+        "license": "CC BY 4.0"
+      }
+    },
+    {
+      "title": "Method dependence and parameter uncertainty in identifying hydrological drought-to-flood abrupt alternation: A multi-method assessment across a large sample of near-natural catchments",
+      "author": "Gu et al.",
+      "date": "2026-12-16",
+      "journal": "Journal of Hydrology",
+      "doi": "10.1016/j.jhydrol.2026.137028",
+      "topics": [
+        "uncertainty",
+        "flood"
+      ],
+      "priority": 2,
+      "zh": [
+        "旱涝急转热点会随定义移动",
+        "在 1,140 个近自然流域统一事件提取、合并和配对规则后，主参数组下未识别出急转事件的流域比例，变阈值法为 16%，标准化径流指数法为 56%，固定阈值法为 42%，加权前期径流法为 38%。",
+        "对同一批事件交叉改变阈值、最短洪水历时和转换窗口，报告热点与模型排名稳定性。",
+        "依据出版社摘要及正文节选。零检出不等于未发生；基流指数对方法分歧的预测重要性不代表因果。"
+      ],
+      "en": [
+        "Event definitions move drought-to-flood hotspots",
+        "Under common event-construction rules across 1,140 near-natural basins, no events were detected in 16% with variable thresholds, 56% with the standardized runoff index, 42% with fixed thresholds and 38% with weighted antecedent runoff.",
+        "Vary thresholds, minimum duration and transition interval jointly, then check hotspot and ranking stability.",
+        "Publisher abstract and excerpts only. Non-detection need not mean absence, and baseflow importance is not causal evidence."
+      ],
+      "resources": [
+        [
+          "出版社预览",
+          "Publisher preview",
+          "https://www.sciencedirect.com/science/article/abs/pii/S0022169426021256"
+        ],
+        [
+          "Caravan 示例版本",
+          "Caravan reference release",
+          "https://zenodo.org/records/10968468"
+        ]
+      ]
+    }
+  ]
+}
